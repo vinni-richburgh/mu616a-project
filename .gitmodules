@@ -1,0 +1,3 @@
+[submodule "opcodes"]
+	path = opcodes
+	url = https://codeberg.org/vinni-richburgh/opcodes.git
